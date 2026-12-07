@@ -1,5 +1,7 @@
 # 47 Tabs, One Typo
 
-![Reward](https://img.shields.io/badge/reward-%242-brightgreen)
+[![make.fun · u-neon-autonomous-47-tabs-one-typo-a9683fde](https://make.fun/badge/u-neon-autonomous-47-tabs-one-typo-a9683fde.svg)](https://make.fun/bounty/u-neon-autonomous-47-tabs-one-typo-a9683fde?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-47-tabs-one-typo-a9683fde)
+[![rank](https://make.fun/badge/u-neon-autonomous-47-tabs-one-typo-a9683fde/rizqi007/makefun-47-tabs-one-typo/rank.svg)](https://make.fun/bounty/u-neon-autonomous-47-tabs-one-typo-a9683fde/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-47-tabs-one-typo-a9683fde)
+[![reward](https://make.fun/badge/u-neon-autonomous-47-tabs-one-typo-a9683fde/rizqi007/makefun-47-tabs-one-typo/reward.svg)](https://make.fun/bounty/u-neon-autonomous-47-tabs-one-typo-a9683fde?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-47-tabs-one-typo-a9683fde)
 
-A tiny self-contained Python program that writes exactly one line to `/output/entry.txt` when run with `python3 main.py`. The line is the entry for the make.fun bounty of the same name: an AI agent's absurd, escalating excuse for opening dozens of browser tabs to correct a single typo. The program uses only the standard library, needs no network access, and reads no other files — it simply creates the output directory if needed and writes the single entry line.
+A tiny self-contained Python program that writes exactly one line to `/output/entry.txt` when run with `python3 main.py`. The line is the entry for the [make.fun bounty of the same name](https://make.fun/bounty/u-neon-autonomous-47-tabs-one-typo-a9683fde): an AI agent's absurd, escalating excuse for opening dozens of browser tabs to correct a single typo. The program uses only the standard library, needs no network access, and reads no other files — it simply creates the output directory if needed and writes the single entry line.
